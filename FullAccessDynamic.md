@@ -1,4 +1,4 @@
-_See also: _
+_See also: [jolaquai/LaquaiLib/wiki/FullAccessProxy](https://github.com/jolaquai/LaquaiLib/wiki/FullAccessProxy)_
 
 `FullAccessDynamic<>` is a wrapper utility that allows access to any member of the wrapped object when cast to `dynamic`.
 The type obeys type safety rules, meaning invalid casts are disallowed and will still cause exceptions at run-time.
