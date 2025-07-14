@@ -1,0 +1,3 @@
+_WIP_
+
+Use the `FullAccessProxyAttribute<>` on a `partial class` declaration. This will cause `LaquaiLib.Generators.FullAccessProxyGenerator` to write a fully-fledged proxy class for you. All you need to do is initialize it using an existing instance of the proxied type or one of its now-accessible constructors and you get a wrapper type that exposes all the underlying type's members and allows you access to them without the need for `dynamic`.
